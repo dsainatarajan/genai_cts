@@ -1,6 +1,8 @@
 # Steps to run
 # Launch a new terminal, run the following commands
 conda activate genai
+git clone https://github.com/dsainatarajan/genai_cts.git
+cd genai_cts/Day30
 # Installing the dependencies
 pip install langchain-openai langchain langgraph langchain-core pydantic langchain-community
 # download the Ex1_SQL_Agent_Langchain.py and Run the SQL Agent code
