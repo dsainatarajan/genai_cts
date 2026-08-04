@@ -57,8 +57,18 @@ retriever = vectorstore.as_retriever(
 from langchain_openai import ChatOpenAI
 from langchain_core.prompts import PromptTemplate
 
-llm = ChatOpenAI(model="gpt-4o-mini", temperature=0)
+# Local vLLM endpoint (OpenAI-compatible /v1)
+VLLM_BASE_URL = "http://192.168.51.100:8000/v1"
+VLLM_API_KEY = "not-needed"          # vLLM ignores this unless launched with --api-key
+MODEL = "openai/gpt-oss-120b"
 
+# LLM
+llm = ChatOpenAI(
+    model=MODEL,
+    temperature=0,
+    base_url=VLLM_BASE_URL,
+    api_key=VLLM_API_KEY,
+)
 query_rewrite_prompt = PromptTemplate(
     input_variables=["question"],
     template="""
