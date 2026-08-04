@@ -1,0 +1,11 @@
+# Steps to run
+# Launch a new terminal, run the following commands
+conda activate genai
+# git clone https://github.com/dsainatarajan/genai_cts.git
+cd genai_cts
+git pull origin main 
+cd genai_cts/Day31
+# Installing the dependencies
+pip install langchain  langchain-community  langchain-openai  chromadb  pypdf  langchain-text-splitters langchain-huggingface sentence-transformers
+# download the Ex2_rag_openai.py and Run the SQL Agent code
+python Ex2_rag_openai.py
